@@ -1,0 +1,54 @@
+/*body {
+  background-image: url(../1026/img/Block\ with\ illustration.png);
+}
+h1 {
+  background-color: #b9ff66;
+  background-size: cover;
+}
+h2 {
+  background-color: #b9ff66;
+  font-size: x-large;
+}
+
+input {
+  border-radius: 10px;
+}
+button {
+  font-size: 15vh, 15vw;
+  padding: 10px;
+}
+h2 {
+  font-size: 100px;
+} 
+  */
+.light-green {
+  background-color: #b9ff66;
+}
+.bold {
+  font-weight: 700;
+}
+h1 {
+  display: inline-block;
+  margin: 50px 0 50px 100px;
+  font-size: 40px;
+}
+.ntua-tilte {
+  display: block;
+  margin: 0 0 0 100px;
+}
+.gray-section {
+  background-image: url(../1026/img/Block\ with\ illustration.png);
+  background-size: cover;
+  padding: 170px 100px;
+  margin: 63px 0 0 0;
+}
+.gray-section label {
+  display: block;
+}
+.gray-section input ~ label {
+  display: inline;
+}
+button {
+  background-color: #000000;
+  color: #ffffff;
+}
